@@ -34,25 +34,25 @@ Just a regular university student with a strong nerd streak for data, code, and 
 ```text
 🐱 My GitHub Data
 
-    📦 50.2 MB Used in GitHub's Storage
+    📦 64.8 MB Used in GitHub's Storage
 
-    🏆 112 Contributions in the Year 2026
+    🏆 114 Contributions in the Year 2026
 
     🚫 Not Opted to Hire
 
     📜 7 Public Repositories
 
-    🔑 1 Private Repositories
+    🔑 2 Private Repositories
 
 I Mostly Code in Jupyter Notebook
 
-Jupyter Notebook         3 repos             ███████████░░░░░░░░░░░░░░   42.86 %
-C                        1 repo              ████░░░░░░░░░░░░░░░░░░░░░   14.29 %
-HTML                     1 repo              ████░░░░░░░░░░░░░░░░░░░░░   14.29 %
-Python                   1 repo              ████░░░░░░░░░░░░░░░░░░░░░   14.29 %
-JavaScript               1 repo              ████░░░░░░░░░░░░░░░░░░░░░   14.29 %
+Jupyter Notebook         3 repos             █████████░░░░░░░░░░░░░░░░   37.50 %
+Python                   2 repos             ██████░░░░░░░░░░░░░░░░░░░   25.00 %
+C                        1 repo              ███░░░░░░░░░░░░░░░░░░░░░░   12.50 %
+HTML                     1 repo              ███░░░░░░░░░░░░░░░░░░░░░░   12.50 %
+JavaScript               1 repo              ███░░░░░░░░░░░░░░░░░░░░░░   12.50 %
 
-Last Updated on 04/12/2026 00:46:10 UTC
+Last Updated on 05/12/2026 07:12:56 UTC
 ```
 <!--END_SECTION:waka-->
 
